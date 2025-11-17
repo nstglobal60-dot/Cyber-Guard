@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberGuard — Enterprise Cybersecurity Services</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="./cyber-security-website.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">CG</div>
+        <div>
+          <div style="font-weight:800">CyberGuard</div>
+          <div style="font-size:12px;color:var(--muted)">Enterprise Cybersecurity & Consulting</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#features">Website Features</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#resources">Resources</a></li>
+        </ul>
+      </nav>
+      <div style="display:flex;gap:10px;align-items:center">
+        <a class="cta" href="#contact">Request Quote</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card fade-up delay-1">
+          <h1>Protect your digital world — Managed security, training and incident response</h1>
+          <p class="lead">Comprehensive cybersecurity services for businesses: penetration testing, managed security, cloud security, incident response, training and compliance.</p>
+
+          <div class="features-grid">
+            <div class="feature">Penetration Testing (Web & App)</div>
+            <div class="feature">Managed Detection & Response (MDR)</div>
+            <div class="feature">Cloud Security & Hardening</div>
+            <div class="feature">Incident Response & Recovery</div>
+          </div>
+
+          <div style="margin-top:14px">
+            <div style="display:flex;gap:10px;align-items:center">
+              <span class="chip">ISO & CISSP</span>
+              <span class="chip">GDPR / NIST</span>
+              <span class="chip">Training & Certs</span>
+            </div>
+          </div>
+
+          <div class="search">
+            <input id="q" placeholder="Search services, e.g. penetration testing" />
+            <button onclick="searchSite()">Search</button>
+          </div>
+        </div>
+
+        <aside class="card-side fade-up delay-2">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+            <div style="font-weight:700">Featured Offering</div>
+          </div>
+          <div class="product-sample">
+            <img src="./image/cyber security image.jpeg" alt="service image">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div style="font-weight:700">Full Infrastructure Pen-Test</div>
+                <div style="font-size:13px;color:var(--muted)">Network, web, mobile & cloud</div>
+              </div>
+              <div class="price">Request Quote</div>
+            </div>
+            <div style="font-size:13px;color:var(--muted);margin-top:8px">Includes report, remediation plan, and 30-day verification.</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services" class="section">
+        <h2>Our Services</h2>
+        <div class="cards">
+          <div class="svc fade-up delay-1">
+            <h3>Penetration Testing</h3>
+            <div class="bullet">Web apps, APIs, mobile apps, network, cloud.</div>
+            <div class="bullet">Deliverables: executive summary, technical findings, remediation steps.</div>
+          </div>
+          <div class="svc fade-up delay-2">
+            <h3>Managed Security</h3>
+            <div class="bullet">24/7 monitoring, SIEM, threat hunting and alerts.</div>
+            <div class="bullet">MDR, endpoint protection, and SOC-as-a-service.</div>
+          </div>
+          <div class="svc fade-up delay-3">
+            <h3>Incident Response & Forensics</h3>
+            <div class="bullet">Rapid containment, root-cause analysis, recovery guidance.</div>
+            <div class="bullet">Digital forensics and legal-ready reporting.</div>
+          </div>
+        </div>
+
+        <div class="cards" style="margin-top:12px">
+          <div class="svc fade-up delay-1">
+            <h3>Cloud Security & DevSecOps</h3>
+            <div class="bullet">Cloud hardening, IaC reviews, and container security.</div>
+          </div>
+          <div class="svc fade-up delay-2">
+            <h3>Security Awareness & Training</h3>
+            <div class="bullet">Tailored courses, phishing simulation, and certification prep.</div>
+          </div>
+          <div class="svc fade-up delay-3">
+            <h3>Compliance & Governance</h3>
+            <div class="bullet">Policy creation, GDPR/NIST alignment, audit readiness.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <h2>Website Features (what your site should include)</h2>
+        <div class="features-list">
+          <div class="fl fade-up delay-1">
+            <h4>Homepage (Overview & Branding)</h4>
+            <ul>
+              <li>Clear tagline & one-line value proposition.</li>
+              <li>Trust signals: certifications, logos, short case studies.</li>
+              <li>Primary CTA: Request Quote / Contact Sales.</li>
+            </ul>
+          </div>
+
+          <div class="fl fade-up delay-2">
+            <h4>Services Page</h4>
+            <ul>
+              <li>Dedicated page per service (Pentest, MDR, Cloud).</li>
+              <li>Service details: scope, deliverables, time & pricing model.</li>
+              <li>Relevant badges and industry standards (ISO, CISSP).</li>
+            </ul>
+          </div>
+
+          <div class="fl fade-up delay-3">
+            <h4>Solutions & Sectors</h4>
+            <ul>
+              <li>Solutions for Finance, Healthcare, Education, Public Sector.</li>
+              <li>Use cases and sector-specific compliance notes.</li>
+            </ul>
+          </div>
+
+          <div class="fl fade-up delay-1">
+            <h4>Resources & Proof</h4>
+            <ul>
+              <li>Case studies, whitepapers, reports and research checklists.</li>
+              <li>Blog updates on threats, incident analyses and security tips.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="solutions" class="section">
+        <h2>Solutions by Sector</h2>
+        <div class="split">
+          <div>
+            <div class="panel fade-up delay-1">
+              <h3>Finance & Fintech</h3>
+              <p class="lead">High-value targets need continuous monitoring, PCI/DSS alignment, and strong access controls.</p>
+              <ul class="bullet">
+                <li>Network & application pen testing</li>
+                <li>Payment workflow reviews</li>
+                <li>Incident playbooks & tabletop exercises</li>
+              </ul>
+            </div>
+
+            <div class="panel fade-up delay-2" style="margin-top:12px">
+              <h3>Healthcare & Public Sector</h3>
+              <p class="lead">Protect patient data, maintain compliance with local regulations and secure legacy systems.</p>
+              <ul class="bullet">
+                <li>Data encryption & backup validation</li>
+                <li>Privacy impact assessments</li>
+                <li>Staff training and certification tracks</li>
+              </ul>
+            </div>
+          </div>
+
+          <aside>
+            <div class="panel fade-up delay-3">
+              <h4>Quick Resources</h4>
+              <ul style="color:var(--muted);font-size:14px">
+                <li>Download: Incident Response Checklist</li>
+                <li>Guide: Secure Cloud Migration</li>
+                <li>Whitepaper: Building a Security-first Culture</li>
+              </ul>
+            </div>
+
+            <div class="panel" style="margin-top:12px">
+              <h4>Contact & Quote</h4>
+              <form id="contactForm">
+                <div style="display:flex;flex-direction:column;gap:8px">
+                  <input name="name" placeholder="Your name" required />
+                  <input name="company" placeholder="Company" />
+                  <input name="email" type="email" placeholder="Email" required />
+                  <select name="service">
+                    <option>Penetration Testing</option>
+                    <option>Managed Security</option>
+                    <option>Incident Response</option>
+                    <option>Training</option>
+                  </select>
+                  <button type="submit">Request Quote</button>
+                </div>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="resources" class="section">
+        <h2>Testimonials & Recent Work</h2>
+        <div class="panel fade-up delay-1">
+          <blockquote style="color:var(--muted);font-style:italic">"CyberGuard helped us close critical gaps and significantly reduced our detection time. Their incident team is world-class." — CTO, Fintech</blockquote>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Site essentials (security & trust)</h2>
+        <div class="features-list">
+          <div class="fl">
+            <h4>Technical</h4>
+            <ul>
+              <li>HTTPS + HSTS, WAF, DDoS protection</li>
+              <li>Backend rate limiting, secure cookie flags</li>
+              <li>Regular backups & recovery testing</li>
+            </ul>
+          </div>
+          <div class="fl">
+            <h4>Content & UX</h4>
+            <ul>
+              <li>Clear case studies and results</li>
+              <li>Resource center with downloadable PDFs</li>
+              <li>Contact forms and easy quote flow</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© <span id="yr"></span> CyberGuard — Securing your digital world • <a href="#contact">Request a Quote</a></div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="./cyber-security-website.js"></script>
+</body>
+</html>
